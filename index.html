@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evalutsiya - Next Generation Evaluation System</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Favicon -->
+    <link rel="icon" href="images/image.png" type="image/x-icon">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-text">E</span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loading-text">
+                <span class="progress-number">0</span>%
+            </p>
+            <div class="preloader-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">E</span>
+                <span class="logo-text">valutsiya</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-section="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#features" class="nav-link" data-section="features">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a href="https://github.com/mansur-stack?tab=repositories" class="nav-link" data-section="how-it-works">How It Works</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#analytics" class="nav-link" data-section="analytics">Analytics</a>
+                </li>
+                <li class="nav-item">
+                    <a href="https://t.me/IT_Impulse_code" class="nav-link" data-section="about">About</a>
+                </li>
+            </ul>
+
+            <button class="cta-btn primary-btn">Explore Now</button>
+
+            <div class="hamburger" id="hamburger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-elements">
+            <div class="gradient-sphere gradient-1"></div>
+            <div class="gradient-sphere gradient-2"></div>
+            <div class="grid-bg"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <span class="badge-text">NEXT GENERATION EVALUATION SYSTEM</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="hero-word">Measure.</span>
+                    <span class="hero-word">Analyze.</span>
+                    <span class="hero-word highlight">Evolve.</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Evalutsiya is a futuristic platform designed to transform complex data into meaningful insights and intelligent evaluation.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="cta-btn primary-btn magnetic-btn">Start Exploring</button>
+                    <button class="cta-btn secondary-btn magnetic-btn">
+                        <i class="fas fa-chart-line"></i> View Analytics
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-3d-container">
+                    <canvas id="threeCanvas"></canvas>
+                    <div class="floating-cards">
+                        <div class="float-card card-1">
+                            <div class="card-icon"><i class="fas fa-bolt"></i></div>
+                            <p>Real-Time</p>
+                        </div>
+                        <div class="float-card card-2">
+                            <div class="card-icon"><i class="fas fa-brain"></i></div>
+                            <p>AI Powered</p>
+                        </div>
+                        <div class="float-card card-3">
+                            <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                            <p>Secure</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Stats -->
+        <div class="floating-stats">
+            <div class="stat-card">
+                <div class="stat-number">98.7<span>%</span></div>
+                <div class="stat-label">Accuracy</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">50K<span>+</span></div>
+                <div class="stat-label">Evaluations</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24<span>/7</span></div>
+                <div class="stat-label">Analytics</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">AI</div>
+                <div class="stat-label">Powered Insights</div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <h2 class="section-title">Everything You Need To Evaluate Smarter</h2>
+
+            <div class="features-grid">
+                <!-- AI Analysis -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>AI Analysis</h3>
+                    <p>Intelligent evaluation powered by advanced algorithms and machine learning.</p>
+                    <div class="feature-glow"></div>
+                </div>
+
+                <!-- Smart Insights -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Smart Insights</h3>
+                    <p>Complex data transformed into clear insights and actionable recommendations.</p>
+                    <div class="feature-glow"></div>
+                </div>
+
+                <!-- Real-Time Metrics -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>Real-Time Metrics</h3>
+                    <p>Instant performance monitoring and live data visualization dashboards.</p>
+                    <div class="feature-glow"></div>
+                </div>
+
+                <!-- Advanced Analytics -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-area"></i>
+                    </div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Deep visualization and comprehensive analysis of your evaluation data.</p>
+                    <div class="feature-glow"></div>
+                </div>
+
+                <!-- Secure System -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Secure System</h3>
+                    <p>Modern encryption and reliable architecture for enterprise-grade security.</p>
+                    <div class="feature-glow"></div>
+                </div>
+
+                <!-- Evolution Tracking -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-arrow-up-right"></i>
+                    </div>
+                    <h3>Evolution Tracking</h3>
+                    <p>Track growth and performance metrics over time with detailed analytics.</p>
+                    <div class="feature-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="section-container">
+            <h2 class="section-title">How It Works</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">01</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Input Data</h3>
+                        <p>Upload and configure your data sources for evaluation and analysis.</p>
+                    </div>
+                    <div class="timeline-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">02</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>AI Processing</h3>
+                        <p>Our advanced AI processes your data with intelligent algorithms.</p>
+                    </div>
+                    <div class="timeline-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">03</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Smart Evaluation</h3>
+                        <p>Receive accurate evaluations powered by machine learning.</p>
+                    </div>
+                    <div class="timeline-arrow">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                </div>
+
+                <div class="timeline-item last">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">04</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Actionable Insights</h3>
+                        <p>Get clear, actionable insights to drive decision making.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Analytics -->
+    <section class="analytics" id="analytics">
+        <div class="section-container">
+            <h2 class="section-title">Turn Data Into Decisions</h2>
+
+            <div class="analytics-dashboard">
+                <div class="dashboard-card metric-card">
+                    <div class="card-header">
+                        <h4>Data Analysis</h4>
+                        <span class="metric-value">94.2%</span>
+                    </div>
+                    <div class="chart-container">
+                        <svg class="line-chart" viewBox="0 0 100 50">
+                            <polyline points="0,40 20,30 40,25 60,15 80,10 100,5" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="dashboard-card metric-card">
+                    <div class="card-header">
+                        <h4>Performance Score</h4>
+                        <span class="metric-value">89.5%</span>
+                    </div>
+                    <div class="chart-container">
+                        <div class="progress-ring">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" class="ring-bg"></circle>
+                                <circle cx="50" cy="50" r="45" class="ring-progress"></circle>
+                            </svg>
+                            <span class="ring-value">89%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card metric-card">
+                    <div class="card-header">
+                        <h4>Growth Metrics</h4>
+                        <span class="metric-value">+27.3%</span>
+                    </div>
+                    <div class="chart-container">
+                        <div class="bars">
+                            <div class="bar" style="height: 30%;"></div>
+                            <div class="bar" style="height: 45%;"></div>
+                            <div class="bar" style="height: 60%;"></div>
+                            <div class="bar" style="height: 75%;"></div>
+                            <div class="bar" style="height: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card metric-card">
+                    <div class="card-header">
+                        <h4>System Health</h4>
+                        <span class="metric-value">99.9%</span>
+                    </div>
+                    <div class="chart-container status-chart">
+                        <div class="status-dots">
+                            <div class="dot active"></div>
+                            <div class="dot active"></div>
+                            <div class="dot active"></div>
+                            <div class="dot active"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Experience Section -->
+    <section class="experience" id="experience">
+        <div class="experience-bg">
+            <div class="stars"></div>
+            <div class="particles-bg"></div>
+            <div class="grid-overlay"></div>
+        </div>
+
+        <div class="experience-content">
+            <h2 class="experience-title">Evolution Never Stops</h2>
+            <p class="experience-subtitle">Continuous innovation in data evaluation and analysis</p>
+            
+            <div class="floating-objects">
+                <div class="float-obj obj-1"></div>
+                <div class="float-obj obj-2"></div>
+                <div class="float-obj obj-3"></div>
+                <div class="float-obj obj-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Section -->
+    <section class="performance">
+        <div class="section-container">
+            <h2 class="section-title">Performance & Capabilities</h2>
+
+            <div class="performance-grid">
+                <div class="performance-item">
+                    <h4>Data Analysis</h4>
+                    <div class="performance-bar">
+                        <div class="bar-fill" data-value="95"></div>
+                    </div>
+                    <span class="performance-value">95%</span>
+                </div>
+
+                <div class="performance-item">
+                    <h4>AI Evaluation</h4>
+                    <div class="performance-bar">
+                        <div class="bar-fill" data-value="92"></div>
+                    </div>
+                    <span class="performance-value">92%</span>
+                </div>
+
+                <div class="performance-item">
+                    <h4>Insight Accuracy</h4>
+                    <div class="performance-bar">
+                        <div class="bar-fill" data-value="98"></div>
+                    </div>
+                    <span class="performance-value">98%</span>
+                </div>
+
+                <div class="performance-item">
+                    <h4>System Performance</h4>
+                    <div class="performance-bar">
+                        <div class="bar-fill" data-value="97"></div>
+                    </div>
+                    <span class="performance-value">97%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-container">
+            <h2 class="section-title">What Users Say</h2>
+
+            <div class="testimonials-wrapper">
+                <button class="slider-btn prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="testimonials-carousel" id="testimonialsCarousel">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">Evalutsiya transformed how we analyze our data. The AI insights are incredibly accurate and actionable.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SA</div>
+                            <div>
+                                <p class="author-name">Sarah Anderson</p>
+                                <p class="author-role">Data Scientist</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">The platform's real-time analytics dashboard is unmatched. It's become essential to our decision-making process.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JK</div>
+                            <div>
+                                <p class="author-name">James Kumar</p>
+                                <p class="author-role">Product Manager</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">Finally a platform that matches our enterprise needs. Security, speed, and accuracy in one solution.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MP</div>
+                            <div>
+                                <p class="author-name">Maria Petrov</p>
+                                <p class="author-role">CTO</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-btn next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="final-cta">
+        <div class="cta-bg-elements">
+            <div class="cta-gradient-1"></div>
+            <div class="cta-gradient-2"></div>
+        </div>
+
+        <div class="section-container">
+            <div class="cta-content">
+                <h2>Ready To Start Your Evolution?</h2>
+                <p>Transform your data into powerful insights with Evalutsiya</p>
+                <button class="cta-btn primary-btn magnetic-btn cta-large">
+                    <span>Explore Evalutsiya</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bg">
+            <div class="footer-grid"></div>
+            <div class="footer-particles"></div>
+        </div>
+
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Evalutsiya</h4>
+                    <p>A next-generation platform for intelligent data evaluation and analysis powered by advanced AI.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="https://github.com/mansur-stack?tab=repositories">Features</a></li>
+                        <li><a href="https://github.com/mansur-stack?tab=repositories">Analytics</a></li>
+                        <li><a href="https://github.com/mansur-stack?tab=repositories">How It Works</a></li>
+                        <li><a href="https://github.com/mansur-stack?tab=repositories">About</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://github.com/mansur-stack?tab=repositories"><i class="fab fa-github"></i> GitHub</a></li>
+                        <li><a href="https://github.com/mansur-stack?tab=repositories"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                        <li><a href="https://github.com/mansur-stack?tab=repositories"><i class="fab fa-telegram"></i> Telegram</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Evalutsiya. Designed for the future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- JavaScript Files -->
+    <script src="js/three-scene.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
